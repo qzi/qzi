@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi，I'm Leon aka qzi@Github. 👋
 
 <!--
 **qzi/qzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
